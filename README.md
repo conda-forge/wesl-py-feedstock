@@ -46,6 +46,13 @@ Current build status
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/wesl-py-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_is_python_mintrue" alt="variant">
                 </a>
               </td>
+            </tr><tr>
+              <td>osx_arm64_is_python_mintrue</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=29832&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/wesl-py-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_is_python_mintrue" alt="variant">
+                </a>
+              </td>
             </tr>
           </tbody>
         </table>
