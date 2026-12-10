@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.1"
+  version: "0.2.2"
   python_min: "3.12"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/w/wesl-py/wesl_py-${{ version }}.tar.gz
-  sha256: 86f69a9c7132aaffd22e56a56b6b1794bd8787955ffb8e137b89777b150989cf
+  sha256: d0828e111a94e9748a65e5013e4092ce6148bf79b9b80281c5af14ee064a30f3
 
 build:
   number: 0
