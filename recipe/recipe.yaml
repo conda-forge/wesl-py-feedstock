@@ -13,7 +13,7 @@ source:
   sha256: d0828e111a94e9748a65e5013e4092ce6148bf79b9b80281c5af14ee064a30f3
 
 build:
-  number: 0
+  number: 1
   skip:
     - not is_python_min
   python:
@@ -42,7 +42,7 @@ requirements:
     - python >=${{ python_min }}
   run_constraints:
     - pytest >=9.1
-    - wgpu-py >=0.32,<0.33
+    - wgpu-py >=0.32,<0.34
 
 tests:
   - python:
